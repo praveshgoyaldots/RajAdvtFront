@@ -1,0 +1,191 @@
+.col-slider {
+  -webkit-box-flex: 1;
+  flex: 1 1 80%;
+}
+
+.col-advertisement {
+  -webkit-box-flex: 1;
+  flex: 1 1 20%;
+  height: 100%;
+}
+
+.web-advertisement-card {
+  /* max-height: 796px; */
+  overflow: auto;
+  height: 100%;
+  background: #fff0ed;
+  padding: 15px;
+  white-space: normal;
+  word-break: break-all;
+  height: 100%;
+}
+
+.web-advertisement-card-items div.url_content {
+  padding: 10px 10px 4px 10px;
+  display: inline-block;
+  width: 100%;
+}
+
+.web-advertisement-card-items div.url_content p {
+  width: calc(100% - 45px);
+  float: left;
+}
+
+.web-advertisement-card-items div.url_content i {
+  float: right;
+}
+
+.web-advertisement-card-items-img {
+  border: 2px solid #d4e2f3;
+  display: block;
+  border-radius: 15px;
+  overflow: hidden;
+  background: #fff;
+  text-align: center;
+  padding: 15px;
+  box-shadow: 0 0 20px #cfcfcf;
+}
+
+.web-advertisement-card-items-img img {
+  max-height: 230px;
+  margin: auto;
+}
+
+.web-advertisement-card-items p {
+  margin: 0;
+  text-align: left;
+  font-size: 100%;
+}
+
+.web-advertisement-card-items {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #c5c5c5;
+  color: #000;
+  margin-bottom: 15px;
+  margin-bottom: 15px;
+    padding: 10px 15px;
+    line-height: normal;
+}
+
+.web-advertisement-adv-btn {
+  display: block;
+  background: #151d4c;
+  padding: 8px 4px;
+  border-radius: 15px;
+  text-align: center;
+  color: #fff !important;
+  margin-bottom: 12px;
+  font-size: 100%;
+}
+
+.web-advertisement-card .web-advertisement-adv-btn:nth-child(2) {
+  background: #37743a;
+}
+
+.web-advertisement-card .web-advertisement-adv-btn:nth-child(3) {
+  background: #673ab7;
+}
+
+.web-advertisement-card .web-advertisement-adv-btn:nth-child(4) {
+  background: #e91e63;
+}
+
+.web-advertisement-card .web-advertisement-adv-btn:nth-child(5) {
+  background: #607d8b;
+}
+
+.web-advertisement-card .web-advertisement-adv-btn:nth-child(6) {
+  background: #f44336;
+}
+
+.web-advertisement-card .web-advertisement-adv-btn:nth-child(7) {
+  background: #9f8e00;
+}
+
+.text-no-record {
+  font-size: 20px;
+  text-align: center;
+  color: #d70000;
+  margin: 10px 0px;
+}
+
+.web-advertisement-card::-webkit-scrollbar {
+  width: 6px;
+}
+
+.web-advertisement-card::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+}
+
+.web-advertisement-card::-webkit-scrollbar-thumb {
+  background-color: #153ead;
+  outline: none;
+}
+
+
+@media screen and (max-width:1450px) {
+
+  .col-slider {
+    flex: 1 1 65%;
+  }
+
+}
+
+@media screen and (max-width:1000px) {
+
+  .col-slider {
+    flex: 1 1 100%;
+  }
+
+}
+
+
+.adv-social-media-fb,
+.adv-social-twitter {
+  font-size: 105%;
+  color: #000;
+  background: #fff;
+  padding: 6px 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #e5e5e5;
+  border: solid 2px #dfdfdf;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 500;
+}
+
+.adv-social-media-fb i,
+.adv-social-twitter i {
+  margin-right: 8px;
+  font-size: 28px;
+  color: #000;
+}
+
+.adv-social-media-fb {
+  background: #e6f2fd;
+  color: #135da4;
+
+}
+
+.adv-social-media-fb i {
+  color: #135da4;
+}
+
+.adv-social-twitter {
+  color: #1da1f2;
+}
+
+.adv-social-twitter i {
+  color: #1da1f2;
+}
+
+.adv-social-media-fb,
+.adv-social-twittera:hover {
+  background: #fff;
+}
+
+img {
+  max-width: 100%;
+}
