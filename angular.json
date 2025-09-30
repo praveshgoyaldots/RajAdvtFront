@@ -164,5 +164,8 @@
       }
     }
   },
-  "defaultProject": "Advertisement"
+  "defaultProject": "Advertisement",
+  "cli": {
+    "analytics": false
+  }
 }
